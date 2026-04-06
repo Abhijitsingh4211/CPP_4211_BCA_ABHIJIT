@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>C++ ASSIGNMENT PROGRAM</title>
+    <style>
+      /* General body style */
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #e0e0e0; /* light grey background */
+        color: #222; /* dark text */
+        margin: 0;
+        padding: 0;
+      }
+
+      /* Header styling */
+      header {
+        background-color: #111; /* black header */
+        color: #e0e0e0; /* light grey text */
+        text-align: center;
+        padding: 25px 0;
+        border-bottom: 3px solid #555;
+      }
+
+      header h1 {
+        margin: 0;
+        font-size: 28px;
+        letter-spacing: 1px;
+      }
+
+      /* Main content area */
+      main {
+        padding: 30px 20px;
+      }
+
+      /* Button container to arrange buttons in rows */
+      .button-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px; /* space between buttons */
+        justify-content: center; /* center buttons */
+      }
+
+      /* Simple button style */
+      .button-container a button {
+        background-color: #111; /* black button */
+        color: #e0e0e0; /* light grey text */
+        border: none;
+        padding: 15px 25px;
+        cursor: pointer;
+        font-size: 16px;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+        flex: 1 1 calc(25% - 20px); /* max 4 buttons per row */
+        box-sizing: border-box;
+        box-shadow: 2px 2px 6px rgba(0,0,0,0.3); /* subtle shadow */
+      }
+
+      /* Button hover effect */
+      .button-container a button:hover {
+        background-color: #555; /* grey on hover */
+        color: white;
+        transform: translateY(-3px); /* slight lift on hover */
+        box-shadow: 3px 5px 10px rgba(0,0,0,0.4);
+      }
+
+      /* Footer styling */
+      footer {
+        background-color: #111; /* black footer */
+        color: #e0e0e0; /* light grey text */
+        text-align: center;
+        padding: 20px 0;
+        margin-top: 40px;
+        border-top: 3px solid #555;
+        font-weight: bold;
+      }
+
+      /* Responsive buttons */
+      @media (max-width: 900px) {
+        .button-container a button {
+          flex: 1 1 calc(50% - 20px); /* 2 per row on medium screens */
+        }
+      }
+
+      @media (max-width: 500px) {
+        .button-container a button {
+          flex: 1 1 100%; /* stack buttons on small screens */
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <h1>C++ PROGRAMMING CODE</h1>
+    </header>
+
+    <!-- Main content -->
+    <main>
+      <div class="button-container">
+        <a href="Functionscpp.html"><button>Functions</button></a>
+        <a href="Inheritancecpp.html"><button>Inheritance</button></a>
+        <a href="Opoverloadingcpp.html"><button>Operator Overloading</button></a>
+        <a href="Virtualfuncpp.html"><button>Virtual Function</button></a>
+        <a href="Filehandlingcpp.html"><button>File Handling</button></a>
+        <a href="Multidimensionarraycpp.html"><button>Multidimension Array</button></a>
+        <a href="Singledimensionarraycpp.html"><button>Single Dimension Array</button></a>
+        <a href="Basiccpp.html"><button>Basic Program</button></a>
+        <a href="Dataconversioncpp.html"><button>Data Conversion</button></a>
+        <a href="Objectorientedcpp.html"><button>Object Oriented</button></a>
+        <a href="Stringcpp.html"><button>String</button></a>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      SUBMITTED BY ABHIJIT SINGH 4211/25
+    </footer>
+  </body>
+</html>
